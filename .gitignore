@@ -1,0 +1,13 @@
+.sales-lab.*
+my-plan.json
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+*.jsonl
+results/
+private/
+*.csv
+!rubric.csv

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "context-ireland": {
+      "command": "uvx",
+      "args": [
+        "mcp-proxy-for-aws-cli@2.0.3",
+        "https://context-mcp.eu-west-1.api.aws/mcp",
+        "--service", "context-mcp",
+        "--region", "eu-west-1",
+        "--read-timeout", "310",
+        "--tool-timeout", "360"
+      ],
+      "env": {
+        "AWS_PROFILE": "context-reader",
+        "AWS_REGION": "eu-west-1"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "pricing_url": "https://aws.amazon.com/data/context/pricing/",
+  "checked": "2026-12-25",
+  "region": "eu-west-1",
+  "usd_per_agent_unit": 0.04,
+  "usd_per_billable_graph_gb_month": 5,
+  "trial_limit_units": 3750,
+  "sample_work": {
+    "answers": {"units": 3750, "calls": 2700},
+    "searches": {"units": 3750, "calls": 20000},
+    "traversals": {"units": 3750, "calls": 125000}
+  },
+  "scenarios": {
+    "executive": {
+      "answers": 180, "searches": 0, "traversals": 0,
+      "other_units": 0, "billable_graph_gb_month": 0
+    },
+    "analyst": {
+      "answers": 5400, "searches": 5400, "traversals": 0,
+      "other_units": 0, "billable_graph_gb_month": 2
+    },
+    "batch": {
+      "answers": 0, "searches": 40000, "traversals": 80000,
+      "other_units": 0, "billable_graph_gb_month": 0
+    }
+  }
+}

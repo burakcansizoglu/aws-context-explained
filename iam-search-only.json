@@ -1,0 +1,11 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "SearchOneAgentContext",
+      "Effect": "Allow",
+      "Action": "context:SearchAgentContext",
+      "Resource": "arn:aws:context:eu-west-1:111122223333:agent-context/ac-1234567890abcdef"
+    }
+  ]
+}
